@@ -1,6 +1,6 @@
 {
   "name": "textpass",
-  "description": "TextPass für Gestaltung und Überarbeitung deutscher Texte",
+  "description": "TextPass: Deutsches Lektorat und redaktionelle Textüberarbeitung in sieben Schritten gegen KI-Floskeln.",
   "owner": {
     "name": "Olaf Wulf"
   },
@@ -11,17 +11,28 @@
         "type": "local",
         "path": "./plugins/textpass-de"
       },
-      "description": "Deutsche Texte mit offenen Fragen, sieben Prüfschritten und zwei redaktionellen Durchläufen gestalten und überarbeiten.",
-      "version": "1.2.0",
+      "description": "Überarbeitet deutsche Texte und beauftragte Entwürfe in 7 Schritten gegen KI-Floskeln – mit offenem Frage-Agenten, Strukturpass, frischer Verständnisprobe am Endtext und Ton-Anpassung ohne Faktenverlust.",
+      "version": "1.3.0",
       "author": {
         "name": "Olaf Wulf"
       },
       "homepage": "https://olwulf-commits.github.io/",
       "keywords": [
-        "TextPass",
+        "German",
+        "writing",
+        "editing",
+        "text revision",
+        "proofreading",
+        "copyediting",
+        "editorial",
+        "style",
         "Deutsch",
+        "Textüberarbeitung",
+        "Lektorat",
+        "Redaktion",
         "Schreiben",
-        "Textüberarbeitung"
+        "Stilprüfung",
+        "TextPass"
       ]
     }
   ]

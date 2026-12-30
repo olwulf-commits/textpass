@@ -1,7 +1,7 @@
 {
   "name": "textpass-de",
-  "version": "1.2.0",
-  "description": "Deutsche Texte mit offenen Fragen, sieben Prüfschritten und zwei redaktionellen Durchläufen gestalten und überarbeiten.",
+  "version": "1.3.0",
+  "description": "Überarbeitet deutsche Texte und beauftragte Entwürfe in 7 Schritten gegen KI-Floskeln – mit offenem Frage-Agenten, Strukturpass, frischer Verständnisprobe am Endtext und Ton-Anpassung ohne Faktenverlust.",
   "author": {
     "name": "Olaf Wulf"
   },
@@ -11,6 +11,17 @@
     "German",
     "writing",
     "editing",
+    "text revision",
+    "proofreading",
+    "copyediting",
+    "editorial",
+    "style",
+    "Deutsch",
+    "Textüberarbeitung",
+    "Lektorat",
+    "Redaktion",
+    "Schreiben",
+    "Stilprüfung",
     "TextPass"
   ],
   "logo": "assets/icon.png"

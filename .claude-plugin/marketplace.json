@@ -1,6 +1,6 @@
 {
   "name": "textpass",
-  "description": "TextPass für Gestaltung und Überarbeitung deutscher Texte",
+  "description": "TextPass: Deutsches Lektorat und redaktionelle Textüberarbeitung in sieben Schritten gegen KI-Floskeln.",
   "owner": {
     "name": "Olaf Wulf"
   },
@@ -8,7 +8,7 @@
     {
       "name": "textpass-de",
       "source": "./plugins/textpass-de",
-      "description": "Offene Fragen, freier Aufbau und Bedeutungsbindung für deutsche Texte"
+      "description": "7-Schritte-Lektorat für deutsche Texte: offene Fragen, freier Aufbau, Verständnisprobe am Endtext und Bedeutungsbindung."
     }
   ]
 }

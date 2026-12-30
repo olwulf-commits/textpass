@@ -1,7 +1,7 @@
 {
   "name": "textpass-de",
-  "description": "TextPass gestaltet und überarbeitet deutsche Texte mit offenen Fragen, freiem Aufbau und Bedeutungsbindung.",
-  "version": "1.2.0",
+  "description": "Überarbeitet deutsche Texte und beauftragte Entwürfe in 7 Schritten gegen KI-Floskeln – mit offenem Frage-Agenten, Strukturpass, frischer Verständnisprobe am Endtext und Ton-Anpassung ohne Faktenverlust.",
+  "version": "1.3.0",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://github.com/olwulf-commits/textpass/blob/main/PRIVACY.en.md",
   "author": {
@@ -13,7 +13,16 @@
     "writing",
     "editing",
     "text revision",
+    "proofreading",
+    "copyediting",
+    "editorial",
+    "style",
     "Deutsch",
-    "Textüberarbeitung"
+    "Textüberarbeitung",
+    "Lektorat",
+    "Redaktion",
+    "Schreiben",
+    "Stilprüfung",
+    "TextPass"
   ]
 }
