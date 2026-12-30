@@ -1,6 +1,6 @@
 # Privacy Notice for TextPass
 
-Effective: September 30, 2026
+Effective: December 30, 2026
 
 [Deutsche Fassung](PRIVACY.md)
 
@@ -12,6 +12,6 @@ The AI application used processes input and output in accordance with the terms 
 
 If the optional external reference tools are used, search terms may be transmitted to these services by the AI application. Personal information and confidential text passages should not be included in such requests.
 
-When contacting us voluntarily or making public GitHub posts, the publisher receives the information provided there. Please do not publish any confidential texts or personal data of third parties there.
+When contacting the publisher voluntarily or making public GitHub posts, the publisher processes the information provided to handle your request (legal basis: Art. 6(1)(f) GDPR). Data is deleted once it is no longer needed for handling the inquiry or legal obligations. Please do not publish confidential texts or personal data of third parties.
 
-Contact: olafwulf@msn.com
+Controller and contact: Olaf Wulf, Adalbert-Stifter-Straße 12, 30655 Hannover, Germany, e-mail: hallo (AT) meine-kaffeewelt.de. You have the right of access, rectification, erasure, restriction of processing, objection, and the right to lodge a complaint with a supervisory authority (e.g., the State Commissioner for Data Protection of Lower Saxony, Germany). Detailed privacy information for the project website is available at https://olwulf-commits.github.io/datenschutz.html.
